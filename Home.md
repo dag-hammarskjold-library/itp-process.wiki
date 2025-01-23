@@ -12,8 +12,11 @@ Stack: Python/Flask, MongoDB, AWS Serverless (Lambda and API Gateway)
 # Repository
 https://github.com/dag-hammarskjold-library/itp-process
 
-# Users
-Producers of the ITPP
+# Users and Stakeholders
+Producers of the ITPP; Consumers of the ITPP
+
+Also who requests changes, who implements changes, who deploys updates, etc.?
+
 
 # Deployment and Infrastructure
 Zappa -> Lambda & API Gateway
