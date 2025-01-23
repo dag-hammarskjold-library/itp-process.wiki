@@ -1,0 +1,31 @@
+# Description
+What is this application? What does it do? 
+
+What subsections do we need here?
+
+Type: Web application
+
+Link: https://vrjd5z6e2e.execute-api.us-east-1.amazonaws.com/dev
+
+Stack: Python/Flask, MongoDB, AWS Serverless (Lambda and API Gateway)
+
+# Repository
+https://github.com/dag-hammarskjold-library/itp-process
+
+# Users
+Producers of the ITPP
+
+# Deployment
+Zappa -> Lambda & API Gateway
+Details: CI/CD (where to look), how to trigger a deployment, etc.
+
+# Monitoring
+Cloudwatch (itp-process log group)
+How to determine 
+
+# Administration
+What are the regular and ad-hoc tasks that administrators need to perform?
+
+
+
+
