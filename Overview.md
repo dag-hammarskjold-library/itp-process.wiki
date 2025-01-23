@@ -17,6 +17,7 @@ Producers of the ITPP
 
 # Deployment
 Zappa -> Lambda & API Gateway
+
 Details: CI/CD (where to look), how to trigger a deployment, etc.
 
 # Monitoring
