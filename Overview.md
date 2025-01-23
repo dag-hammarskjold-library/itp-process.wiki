@@ -15,10 +15,12 @@ https://github.com/dag-hammarskjold-library/itp-process
 # Users
 Producers of the ITPP
 
-# Deployment
+# Deployment and Infrastructure
 Zappa -> Lambda & API Gateway
 
 Details: CI/CD (where to look), how to trigger a deployment, etc.
+
+Parameters in use (Parameter Store)
 
 # Monitoring
 Cloudwatch (itp-process log group)
