@@ -21,7 +21,10 @@ Details: CI/CD (where to look), how to trigger a deployment, etc.
 
 # Monitoring
 Cloudwatch (itp-process log group)
-How to determine 
+
+How to determine if the app is running.
+
+NB: Exclude this section for applications that aren't in continual operation (i.e., standalone scripts)
 
 # Administration
 What are the regular and ad-hoc tasks that administrators need to perform?
